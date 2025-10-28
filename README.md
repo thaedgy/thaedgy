@@ -1,4 +1,5 @@
 ## Hi there 👋
+#I'm just a student triying to learn
 
 <!--
 **thaedgy/thaedgy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
